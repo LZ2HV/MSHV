@@ -16,6 +16,8 @@ Acknowledgements to IU8LMC, Martino - ARI Caserta for FT2 mode.
 
 
 To the moment New in version 2.76.8 rc030
+Added: For Telnet Clusters connections, detailed disconnect reason if callsign is already connected or login timeout is active.
+Added: In old FT8 decoder, filter for false decodes.
 Added: For Telnet Clusters connections, popup information if user is not registered and spot is not accepted. 
 Correction some crashes in QT6.
 Correction of syntactic errors accumulated during the rewriting of the code up to QT6.

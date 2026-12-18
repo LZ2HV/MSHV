@@ -15,17 +15,16 @@ and other members of the WSJT Development Group.
 Acknowledgements to IU8LMC, Martino - ARI Caserta for FT2 mode.
 
 
-New in version 2.76.8:	2026-xx-xx
+New in version 2.76.8:	2026-12-18
 Added: For Telnet Clusters connections, detailed disconnect reason if callsign is already connected or login timeout is active.
 Added: In old FT8 decoder, filter for false decodes.
 Added: For Telnet Clusters connections, popup information if user is not registered and spot is not accepted. 
 Correction some crashes in QT6.
 Correction of syntactic errors accumulated during the rewriting of the code up to QT6.
-Major changes for MSHV, software is reworded to be compatible with QT5 and QT6.
+Major changes for MSHV, software is rewritten to be compatible with QT5 and QT6.
 Added: In Widget "Text Highlight", highlighting "Locator in message".
 Changed: In mode FT, Q65, MSK, if you use Automatic Sequencing (ASeq), after your first TX with report, "report" will be locked to the end of QSO.
 Corrected: Flex panel for ALC level of SliceB.
-
 
 New in version 2.76.7:	2026-10-05
 Added: Saving column widths in Log Widget and restoring them at startup.
